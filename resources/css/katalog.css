@@ -1,0 +1,246 @@
+/* =========================
+   KATALOG BUKU
+========================= */
+
+.book-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.05);
+    transition: all .35s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.1);
+}
+
+/* IMAGE */
+
+.book-image {
+    height: 220px;
+    overflow: hidden;
+}
+
+.book-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.book-card:hover img {
+    transform: scale(1.08);
+}
+
+/* CONTENT */
+
+.book-content {
+    padding: 24px;
+}
+
+/* BADGE */
+
+.book-badge {
+    display: inline-block;
+    background: #f3f4f6;
+    color: #374151;
+    font-size: 13px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+/* TITLE */
+
+.book-title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #111827;
+}
+
+/* META */
+
+.book-meta {
+    display: flex;
+    gap: 16px;
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 12px;
+}
+
+.book-meta i {
+    margin-right: 4px;
+}
+
+/* DESCRIPTION */
+
+.book-desc {
+    color: #6b7280;
+    font-size: 15px;
+    margin-bottom: 16px;
+    line-height: 1.6;
+}
+
+/* LINK */
+
+.book-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    color: #16a34a;
+    transition: .25s;
+}
+
+.book-link:hover {
+    gap: 12px;
+    color: #15803d;
+}
+
+/* FILTER BUTTON */
+
+.book-filter{
+padding:8px 18px;
+border-radius:8px;
+background:#f3f4f6;
+font-size:14px;
+transition:.3s;
+}
+
+.book-filter:hover{
+background:#e5e7eb;
+}
+
+.book-filter.active{
+background:#16a34a;
+color:white;
+}
+
+
+/* CARD 3D */
+
+.book-card{
+background:white;
+border-radius:18px;
+overflow:hidden;
+box-shadow:0 20px 50px rgba(0,0,0,0.08);
+transition:all .4s ease;
+transform-style:preserve-3d;
+}
+
+.book-card:hover{
+transform:rotateY(6deg) rotateX(6deg) scale(1.03);
+box-shadow:0 30px 70px rgba(0,0,0,0.15);
+}
+
+
+/* IMAGE */
+
+.book-image{
+position:relative;
+height:220px;
+overflow:hidden;
+}
+
+.book-image img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+
+/* ISBN */
+
+.isbn-badge{
+position:absolute;
+top:10px;
+left:10px;
+background:#111827;
+color:white;
+font-size:12px;
+padding:4px 10px;
+border-radius:6px;
+}
+
+
+/* CONTENT */
+
+.book-content{
+padding:22px;
+text-align:center;
+}
+
+
+/* RATING */
+
+.book-rating{
+color:#facc15;
+display:flex;
+justify-content:center;
+gap:3px;
+margin:8px 0 10px;
+}
+
+.book-rating span{
+color:#6b7280;
+margin-left:6px;
+font-size:14px;
+}
+
+
+/* BUTTON */
+
+.preview-btn{
+margin-top:12px;
+background:#16a34a;
+color:white;
+padding:8px 18px;
+border-radius:8px;
+font-size:14px;
+transition:.3s;
+}
+
+.preview-btn:hover{
+background:#15803d;
+}
+
+
+/* MODAL */
+
+.book-modal{
+display:none;
+position:fixed;
+z-index:999;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+justify-content:center;
+align-items:center;
+}
+
+.modal-content{
+background:white;
+padding:30px;
+border-radius:14px;
+width:400px;
+text-align:center;
+position:relative;
+}
+
+.modal-content img{
+width:100%;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+.close-modal{
+position:absolute;
+top:10px;
+right:15px;
+font-size:26px;
+cursor:pointer;
+}

@@ -1,0 +1,243 @@
+@import "./navbar.css";
+@import "./home.css";
+@import "./layanan.css";
+@import "./katalog.css";
+@import "./berita.css";
+@import "./pengumuman.css";
+@import "./berita-pengumuman.css";
+@import "./footer.css";
+@import "./login.css";
+@import "./penelitian.css";
+@import "./dosen.css";
+@import "./pengabdian.css";
+@import "./publikasi.css";
+@import "./input-hki.css";
+@import "./adminjurnal.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer components {
+
+    /* Sidebar */
+    .sidebar {
+        width: 260px;
+        min-height: 100vh;
+        background: linear-gradient(180deg, #0f7a43, #159957);
+        color: white;
+    }
+
+    .sidebar-divider {
+        border-color: rgba(255, 255, 255, 0.15);
+    }
+
+    .sidebar-menu .nav-link {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 14px;
+        color: white;
+        border-radius: 8px;
+        transition: all .25s ease;
+    }
+
+    .sidebar-menu .nav-link i {
+        font-size: 18px;
+        width: 22px;
+    }
+
+    .sidebar-menu .nav-link:hover {
+        background: rgba(255, 255, 255, 0.15);
+        transform: translateX(3px);
+    }
+
+    .sidebar-menu .nav-link.active {
+        background: white;
+        color: #0f7a43;
+        font-weight: 600;
+    }
+
+    .submenu {
+        display: none;
+        margin-top: 4px;
+    }
+
+    .submenu .nav-link {
+        font-size: 14px;
+        padding: 8px 14px;
+        opacity: .9;
+    }
+
+    .dropdown-toggle-menu {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .arrow {
+        margin-left: auto;
+    }
+
+    .logout-btn {
+        background: #dc3545;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        padding: 10px 14px;
+        font-weight: 500;
+        transition: 0.3s;
+    }
+
+    .logout-btn:hover {
+        background: #bb2d3b;
+        transform: translateY(-1px);
+    }
+
+    .logout-btn i {
+        font-size: 16px;
+    }
+
+    /* SORT TABLE */
+
+    .sort-link {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+    .sort-link:hover {
+        color: #ffd54f;
+    }
+
+    .sort-icon {
+        font-size: 12px;
+        margin-left: 5px;
+    }
+
+    /* Hover row */
+    .table-hover tbody tr:hover {
+        background: #f5f7fa;
+    }
+
+    /* Header tabel */
+    .table thead th {
+        vertical-align: middle;
+        white-space: nowrap;
+    }
+
+    /* tombol aksi */
+    .btn-sm {
+        padding: 4px 10px;
+    }
+
+    /* Tampilan Penelitian */
+    /* CARD */
+
+    .research-card {
+        border: none;
+        border-radius: 10px;
+    }
+
+    /* FILTER */
+
+    .research-filter select {
+        height: 38px;
+    }
+
+    /* TABLE */
+
+    .research-table {
+        font-size: 14px;
+    }
+
+    .research-table thead {
+        background: #f8f9fa;
+        font-weight: 600;
+    }
+
+    .research-table tbody tr:hover {
+        background: #f6faff;
+    }
+
+    /* TITLE */
+
+    .research-title {
+        max-width: 420px;
+        font-weight: 500;
+    }
+
+    /* BADGE */
+
+    .badge-skema {
+        background: #0d6efd;
+        color: white;
+        padding: 5px 10px;
+        border-radius: 6px;
+    }
+
+    .badge-dana {
+        background: #198754;
+        color: white;
+        padding: 5px 10px;
+        border-radius: 6px;
+    }
+
+    .badge-year {
+        background: #6c757d;
+        color: white;
+        padding: 5px 10px;
+        border-radius: 6px;
+    }
+
+    /* ACTION BUTTONS */
+
+    .action-buttons {
+        display: flex;
+        gap: 6px;
+    }
+
+    .btn-detail {
+        background: #17a2b8;
+        color: white;
+    }
+
+    .btn-edit {
+        background: #ffc107;
+        color: black;
+    }
+
+    .btn-delete {
+        background: #dc3545;
+        color: white;
+    }
+
+    /* Loader & Notification */
+    /* SWEETALERT CUSTOM DESIGN */
+    .app-swal-popup {
+        border: 2px solid #16a34a !important;
+        border-radius: 16px !important;
+        box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.15) !important;
+        font-family: "Figtree", sans-serif !important;
+    }
+
+    .app-swal-title {
+        font-size: 22px !important;
+        font-weight: 700 !important;
+        color: #166534 !important;
+        /* hijau tua */
+    }
+
+    .app-swal-text {
+        font-size: 15px !important;
+        color: #374151 !important;
+    }
+
+    .app-swal-confirm {
+        border-radius: 10px !important;
+        padding: 10px 20px !important;
+        font-weight: 600 !important;
+    }
+
+}

@@ -1,0 +1,31 @@
+.menu-card{
+    background:white;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 6px 16px rgba(0,0,0,0.08);
+    transition:0.3s;
+    text-decoration:none;
+    display:block;
+}
+
+.menu-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.menu-icon{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.menu-title{
+    font-size:22px;
+    font-weight:600;
+    color:#333;
+    margin-bottom:10px;
+}
+
+.menu-desc{
+    color:#666;
+    line-height:1.6;
+}

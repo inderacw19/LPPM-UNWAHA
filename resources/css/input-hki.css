@@ -1,0 +1,144 @@
+.hero-hki {
+    background: linear-gradient(180deg, #0f7a43, #159957);
+    color: white;
+}
+
+.card-hki {
+    background: white;
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.card-title {
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #111827;
+}
+
+/* FORM */
+
+.form-label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    display: block;
+    color: #374151;
+}
+
+.form-input {
+    width: 100%;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 10px;
+    transition: .2s;
+}
+
+.form-input:focus {
+    border-color: #2563eb;
+    outline: none;
+}
+
+/* BUTTON */
+
+.btn-submit {
+    background: #2563eb;
+    color: white;
+    padding: 10px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.btn-outline {
+    border: 1px solid #2563eb;
+    color: #2563eb;
+    padding: 8px 18px;
+    border-radius: 8px;
+}
+
+.btn-danger {
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+/* TABLE */
+
+.table-modern {
+    width: 100%;
+}
+
+.table-modern th {
+    text-align: left;
+    font-size: 14px;
+    padding: 10px;
+    background: #f9fafb;
+}
+
+.table-modern td {
+    padding: 10px;
+    border-top: 1px solid #f1f1f1;
+}
+
+/* BADGE */
+
+.badge {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.badge-success {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.badge-warning {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.badge-danger {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+/* DESKRIPSI FILE */
+
+.form-desc{
+    font-size:12px;
+    color:#6b7280;
+    margin-top:4px;
+}
+
+.form-desc a{
+    color:#2563eb;
+    text-decoration:underline;
+}
+
+
+/* RESPONSIVE TABLE */
+
+.table-wrapper{
+    overflow-x:auto;
+}
+
+
+/* MOBILE OPTIMIZATION */
+
+@media (max-width:768px){
+
+.hero-hki h1{
+    font-size:28px;
+}
+
+.card-hki{
+    padding:18px;
+}
+
+.btn-submit{
+    width:100%;
+}
+
+}

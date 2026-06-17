@@ -1,0 +1,70 @@
+.hero-penelitian {
+    background: linear-gradient(180deg, #0f7a43, #159957);
+    color: white;
+}
+
+.table-wrapper {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.table-penelitian {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-penelitian thead {
+    background: #f1f5f9;
+}
+
+.table-penelitian th {
+    padding: 14px;
+    font-size: 13px;
+    text-align: left;
+    color: #374151;
+    font-weight: 600;
+}
+
+.table-penelitian td {
+    padding: 14px;
+    border-top: 1px solid #f1f5f9;
+    font-size: 14px;
+}
+
+.table-penelitian tbody tr:hover {
+    background: #f9fafb;
+}
+
+.judul {
+    font-weight: 600;
+    color: #111827;
+}
+
+.anggota {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.badge-tahun {
+    background: #e0f2fe;
+    color: #0369a1;
+}
+
+.badge-skema {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.badge-dana {
+    background: #fef3c7;
+    color: #92400e;
+}

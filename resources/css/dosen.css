@@ -1,0 +1,122 @@
+.hero-dosen{
+background: linear-gradient(180deg, #159957, #0f7a43);
+color:white;
+}
+
+.stat-card{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 20px rgba(0,0,0,0.05);
+text-align:center;
+}
+
+.stat-title{
+font-size:14px;
+color:#6b7280;
+margin-bottom:6px;
+}
+
+.stat-value{
+font-size:28px;
+font-weight:700;
+color:#1f2937;
+}
+
+.filter-box{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.filter-label{
+font-size:13px;
+font-weight:600;
+color:#374151;
+}
+
+.filter-input{
+width:100%;
+padding:10px;
+border:1px solid #e5e7eb;
+border-radius:8px;
+margin-top:4px;
+}
+
+.btn-filter{
+background:#2563eb;
+color:white;
+padding:10px 16px;
+border-radius:8px;
+font-size:14px;
+}
+
+.btn-reset{
+background:#6b7280;
+color:white;
+padding:10px 16px;
+border-radius:8px;
+font-size:14px;
+}
+
+.card-dosen{
+background:white;
+border-radius:14px;
+box-shadow:0 10px 20px rgba(0,0,0,0.05);
+transition:all .25s ease;
+overflow:hidden;
+}
+
+.card-dosen:hover{
+transform:translateY(-6px);
+box-shadow:0 15px 30px rgba(0,0,0,0.08);
+}
+
+.card-header{
+text-align:center;
+padding:25px;
+border-bottom:1px solid #f1f1f1;
+}
+
+.avatar{
+width:60px;
+height:60px;
+border-radius:50%;
+background:#2563eb;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:22px;
+font-weight:700;
+margin:auto;
+margin-bottom:12px;
+}
+
+.nama-dosen{
+font-weight:700;
+font-size:16px;
+color:#111827;
+}
+
+.jabatan{
+font-size:13px;
+color:#6b7280;
+}
+
+.card-body{
+padding:18px 22px;
+}
+
+.info{
+display:flex;
+justify-content:space-between;
+font-size:13px;
+margin-bottom:6px;
+color:#6b7280;
+}
+
+.info strong{
+color:#111827;
+}

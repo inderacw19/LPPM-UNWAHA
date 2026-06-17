@@ -1,0 +1,119 @@
+/* ================================
+   ADMIN JURNAL PAGE
+================================ */
+
+.admin-jurnal-card {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.admin-jurnal-header {
+    border-bottom: 1px solid #e9ecef;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.header-title h4 {
+    font-size: 18px;
+}
+
+.header-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.admin-jurnal-summary .summary-box {
+    border-radius: 12px;
+}
+
+/* ================================
+   TABLE STYLE
+================================ */
+
+.admin-jurnal-table {
+    border-radius: 12px;
+    border: 1px solid #e9ecef;
+    overflow: hidden;
+}
+
+/* Hilangkan scroll tabel internal */
+.admin-jurnal-table.table-responsive {
+    overflow-x: auto;
+    /* hanya horizontal jika layar kecil */
+    overflow-y: visible !important;
+}
+
+.admin-table {
+    margin: 0;
+    font-size: 14px;
+}
+
+.admin-table thead th {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: #495057;
+    border-bottom: 1px solid #dee2e6;
+    padding: 14px 12px;
+    white-space: nowrap;
+}
+
+.admin-table tbody td {
+    padding: 14px 12px;
+    vertical-align: top;
+}
+
+.admin-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.penulis-item {
+    margin-bottom: 4px;
+}
+
+.admin-action-buttons .btn {
+    border-radius: 8px;
+}
+
+/* ================================
+   PAGINATION STYLE
+================================ */
+
+.admin-pagination-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-top: 1px solid #e9ecef;
+    padding-top: 15px;
+}
+
+.pagination {
+    margin-bottom: 0;
+}
+
+.pagination .page-link {
+    border-radius: 8px !important;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+    .header-title h4 {
+        font-size: 16px;
+    }
+
+    .admin-table {
+        font-size: 13px;
+    }
+}
